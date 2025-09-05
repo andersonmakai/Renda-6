@@ -1,0 +1,1 @@
+# AngoCasa - UI Design Demo\n\nProjeto Vite + React (TypeScript) com layout parecido ao design fornecido: sidebar escura com ícones, topo com pesquisa e cards de imóveis.\n\n## Como correr\n1. npm install\n2. npm run dev\n3. Abrir http://localhost:5173\n
